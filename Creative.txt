@@ -1,0 +1,77 @@
+### 1. 🆔 产品身份卡 (Product Identity)
+
+*决定项目的第一印象,生死攸关。*
+
+* **项目代号 (Internal Code):** `Project-092`
+* **最终命名 (Public Name):** `network-speed-test-cli**`
+* **一句话标语 (Slogan):** [网速慢] + [极简测速]。解决了打开网页版测速广告多、加载慢的麻烦。
+* **核心痛点 (The "Ouch" Point):** [网速慢] + [极简测速]。解决了打开网页版测速广告多、加载慢的麻烦。
+* **目标受众 (Target Audience):** Python开发者、CLI工具用户、技术极客
+* **CLI 命令名:** `network-speed-test-cli`
+
+### 2. 🎯 MVP 范围界定 (Scope Definition)
+
+*防止功能蔓延 (Scope Creep),确保 24 小时内能写完。*
+
+* **核心功能 (Must-Have):** `speedtest-cli` 库的简单封装。只提取 Ping、下载、上传三个核心数据。
+* **暂不开发 (Nice-to-Have):** 图形界面、配置文件持久化、多语言支持
+* **输入 (Input):** 命令行参数或交互式输入
+* **输出 (Output):** 终端打印或文件生成
+
+### 3. 🧠 核心逻辑与算法 (Core Logic & Algo)
+
+*这是项目的"大脑"。*
+
+* **核心依赖库 (Key Dependencies):** `speedtest-cli` 库的简单封装。只提取 Ping、下载、上传三个核心数据。
+* **伪代码/流程图 (Logic Flow):**
+> 1. 解析命令行参数
+> 2. 验证输入数据
+> 3. 执行核心业务逻辑
+> 4. 格式化输出结果
+> 5. 处理异常情况
+
+* **异常处理策略:** 使用 rich 库提供友好的错误提示,避免打印原始 traceback
+
+### 4. 🦴 代码结构骨架 (File Structure)
+
+*标准化目录结构,方便批量维护。*
+
+```text
+network-speed-test-cli**/
+├── .github/
+│   └── workflows/
+│       ├── test.yml
+│       └── publish.yml
+├── src/
+│   └── network_speed_test_cli**/
+│       ├── __init__.py
+│       ├── __main__.py
+│       ├── cli.py
+│       ├── core.py
+│       └── utils.py
+├── tests/
+├── .gitignore
+├── LICENSE
+├── README.md
+├── pyproject.toml
+└── poetry.lock
+```
+
+### 5. ✨ 视觉与传播设计 (Visuals & Virality)
+
+*这是获取 Star 的关键。*
+
+* **视觉钩子 (Visual Hook):** [视觉]。GIF 展示：终端里的仪表盘指针（ASCII字符）随着下载速度的数字飙升而转动，有一种赛车加速的快感。
+* **Logo 概念:** 使用相关的 Emoji 组合
+* **应用场景示例 (Use Case):** 在 README 中展示最核心的使用场景
+* **社交媒体文案 (Tweet Draft):** "刚刚开源了 network-speed-test-cli** - [网速慢] + [极简测速]。解决了打开网页版测速广告多、加载慢的麻烦。 #python #opensource #cli"
+
+---
+
+## 📋 项目原始描述
+
+**[92] `network-speed-test-cli**`
+
+1. **概念内核:** [网速慢] + [极简测速]。解决了打开网页版测速广告多、加载慢的麻烦。
+2. **实现路径:** `speedtest-cli` 库的简单封装。只提取 Ping、下载、上传三个核心数据。
+3. **爆点预设:** [视觉]。GIF 展示：终端里的仪表盘指针（ASCII字符）随着下载速度的数字飙升而转动，有一种赛车加速的快感。
