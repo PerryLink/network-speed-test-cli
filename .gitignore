@@ -6,3 +6,19 @@ build/
 .venv/
 .pytest_cache/
 *.log
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Internal planning documents
+Creative.txt
+docs/plans/

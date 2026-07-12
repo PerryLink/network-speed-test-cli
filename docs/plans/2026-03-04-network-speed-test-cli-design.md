@@ -217,7 +217,7 @@ display.py 实时显示动画仪表盘
 name = "network-speed-test-cli"
 version = "0.1.0"
 description = "极简网速测试 CLI 工具"
-authors = ["Your Name <your.email@example.com>"]
+authors = ["PerryLink <novelnexusai@outlook.com>"]
 readme = "README.md"
 packages = [{include = "network_speed_test_cli", from = "src"}]
 

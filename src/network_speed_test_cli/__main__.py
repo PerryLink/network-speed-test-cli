@@ -15,7 +15,7 @@ def main() -> None:
         sys.exit(0)
     except Exception as exc:
         console.print(f"\n[bold red]❌ 意外错误：{exc}[/bold red]")
-        console.print("[dim]请提交 Issue：https://github.com/yourusername/network-speed-test-cli/issues[/dim]")
+        console.print("[dim]请提交 Issue：https://github.com/PerryLink/network-speed-test-cli/issues[/dim]")
         sys.exit(1)
 
 

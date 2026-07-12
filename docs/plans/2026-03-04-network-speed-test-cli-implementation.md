@@ -53,11 +53,11 @@ poetry init \
 name = "network-speed-test-cli"
 version = "0.1.0"
 description = "极简网速测试 CLI 工具，解决网页版测速广告多、加载慢的问题"
-authors = ["Your Name <your.email@example.com>"]
+authors = ["PerryLink <novelnexusai@outlook.com>"]
 readme = "README.md"
 license = "MIT"
-homepage = "https://github.com/yourusername/network-speed-test-cli"
-repository = "https://github.com/yourusername/network-speed-test-cli"
+homepage = "https://github.com/PerryLink/network-speed-test-cli"
+repository = "https://github.com/PerryLink/network-speed-test-cli"
 keywords = ["network", "speed", "test", "cli", "speedtest"]
 classifiers = [
     "Environment :: Console",
@@ -861,7 +861,7 @@ git commit -m "feat: add interactive CLI menu with test options"
 """network-speed-test-cli - 极简网速测试 CLI 工具"""
 
 __version__ = "0.1.0"
-__author__ = "Your Name"
+__author__ = "PerryLink"
 ```
 
 **Step 2: 写入 __main__.py**
@@ -884,7 +884,7 @@ def main() -> None:
         sys.exit(0)
     except Exception as exc:
         console.print(f"\n[bold red]❌ 意外错误：{exc}[/bold red]")
-        console.print("[dim]请提交 Issue：https://github.com/yourusername/network-speed-test-cli/issues[/dim]")
+        console.print("[dim]请提交 Issue：https://github.com/PerryLink/network-speed-test-cli/issues[/dim]")
         sys.exit(1)
 
 
@@ -981,7 +981,7 @@ nst
 ## 开发
 
 ```bash
-git clone https://github.com/yourusername/network-speed-test-cli
+git clone https://github.com/PerryLink/network-speed-test-cli
 cd network-speed-test-cli
 poetry install
 poetry run nst
@@ -1131,7 +1131,7 @@ git commit -m "chore: final verification and cleanup"
 **Step 5: 推送到 GitHub**
 
 ```bash
-git remote add origin https://github.com/yourusername/network-speed-test-cli.git
+git remote add origin https://github.com/PerryLink/network-speed-test-cli.git
 git push -u origin master
 ```
 

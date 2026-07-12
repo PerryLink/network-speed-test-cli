@@ -2,14 +2,14 @@
 name = "network-speed-test-cli"
 version = "0.1.0"
 description = "极简网速测试 CLI 工具，解决网页版测速广告多、加载慢的问题"
-authors = ["Developer <dev@network-speed-test-cli.local>"]
+authors = ["PerryLink <novelnexusai@outlook.com>"]
 readme = "README.md"
-license = "MIT"
+license = "Apache-2.0"
 keywords = ["network", "speed", "test", "cli", "speedtest"]
 classifiers = [
     "Environment :: Console",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: MIT License",
+    "License :: OSI Approved :: Apache Software License",
     "Programming Language :: Python :: 3",
     "Topic :: Internet",
     "Topic :: Utilities",
