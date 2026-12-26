@@ -1,7 +1,5 @@
 # network-speed-test-cli
 
-[![PyPI version](https://img.shields.io/pypi/v/network-speed-test-cli.svg)](https://pypi.org/project/network-speed-test-cli/)
-[![Python](https://img.shields.io/pypi/pyversions/network-speed-test-cli.svg)](https://pypi.org/project/network-speed-test-cli/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Tests](https://github.com/PerryLink/network-speed-test-cli/actions/workflows/test.yml/badge.svg)](https://github.com/PerryLink/network-speed-test-cli/actions/workflows/test.yml)
 
@@ -25,15 +23,18 @@ Tired of browser-based speed tests with slow loading and ads? One command gives 
 **Install via pip:**
 
 ```bash
-pip install network-speed-test-cli
+pip install git+https://github.com/PerryLink/network-speed-test-cli.git
 ```
 
 **Run:**
 
 ```bash
-speedtest   # or use the alias
 nst
+network-speed-test
 ```
+
+`nst` and `network-speed-test` are used instead of `speedtest` to avoid colliding
+with the `speedtest` command installed by the `speedtest-cli` dependency.
 
 ## Usage
 
@@ -94,7 +95,7 @@ network-speed-test-cli/
 
 | Component  | Technology |
 |------------|-----------|
-| Language   | Python 3.8+ |
+| Language   | Python 3.10+ |
 | CLI UI     | [Rich](https://github.com/Textualize/rich) |
 | Speed Test | [speedtest-cli](https://github.com/sivel/speedtest-cli) |
 | Packaging  | [Poetry](https://python-poetry.org/) |
@@ -111,8 +112,6 @@ Licensed under the [Apache License 2.0](LICENSE).
 
 # network-speed-test-cli（中文）
 
-[![PyPI version](https://img.shields.io/pypi/v/network-speed-test-cli.svg)](https://pypi.org/project/network-speed-test-cli/)
-[![Python](https://img.shields.io/pypi/pyversions/network-speed-test-cli.svg)](https://pypi.org/project/network-speed-test-cli/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Tests](https://github.com/PerryLink/network-speed-test-cli/actions/workflows/test.yml/badge.svg)](https://github.com/PerryLink/network-speed-test-cli/actions/workflows/test.yml)
 
@@ -136,15 +135,18 @@ Licensed under the [Apache License 2.0](LICENSE).
 **安装：**
 
 ```bash
-pip install network-speed-test-cli
+pip install git+https://github.com/PerryLink/network-speed-test-cli.git
 ```
 
 **运行：**
 
 ```bash
-speedtest   # 或使用别名
 nst
+network-speed-test
 ```
+
+为避免与依赖 `speedtest-cli` 安装的 `speedtest` 命令冲突，本项目使用
+`nst` 和 `network-speed-test` 作为命令名。
 
 ## 使用指南
 
@@ -180,7 +182,7 @@ network-speed-test-cli/
 
 | 组件    | 技术 |
 |---------|------|
-| 语言    | Python 3.8+ |
+| 语言    | Python 3.10+ |
 | CLI 界面 | [Rich](https://github.com/Textualize/rich) |
 | 测速    | [speedtest-cli](https://github.com/sivel/speedtest-cli) |
 | 打包    | [Poetry](https://python-poetry.org/) |
